@@ -1,0 +1,3 @@
+# Aslında hiçbir şey gerekmez ama ciddi görünsün diye
+# Python 3.x yeterlidir
+# random ve time zaten standart kütüphane
