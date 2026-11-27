@@ -18,7 +18,8 @@ bahaneler = [
     "Komşunun çocuğu 'abi oyun oyna' dedi, bu yüzden kod yazamadım.",
     "Saat dilimi değişti, beynim uyum sağlayamadı.",
     "GitHub Copilot bana 'dinlen' tavsiyesi verdi, dinledim.",
-    "Kuantum fiziğine göre aynı anda hem yaptım hem yapmadım, o yüzden belirsiz."
+    "Kuantum fiziğine göre aynı anda hem yaptım hem yapmadım, o yüzden belirsiz.",
+    "Yeni bahane: Grok bana 'bugün yeter' dedi, o yüzden durdum."
 ]
 
 def bahane_uret():
